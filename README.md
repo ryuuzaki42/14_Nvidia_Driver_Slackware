@@ -3,9 +3,9 @@
 
 ## Version
     Nvidia driver: 580.196.07
-    Slackware 15.0 Kernel: 5.15.223
+    Slackware 15.0 Kernel: 5.15.227
 
-### Last update: 29/10/2026
+### Last update: 07/12/2026
 
 ## Tested in laptops with Nvidia GeForce 930MX and 940MX
     # lspci -v | grep "NVIDIA"
